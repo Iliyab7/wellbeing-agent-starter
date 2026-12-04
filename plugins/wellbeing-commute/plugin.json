@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wellbeing-commute",
+  "version": "0.1.0",
+  "description": "Use Google Maps travel times to plan a calendar-aware departure and prepare a private departure reminder."
+}

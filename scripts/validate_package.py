@@ -49,6 +49,10 @@ REQUIRED = (
     "qa/mvp-verification.json", "tests/test_meal_precision.py", "tests/test_role_catalog.py",
     "tests/test_mvp.py", "tests/test_hae_wire.py", "tests/test_bootstrap_mvp.py",
     "tests/test_mcp_mvp.py", "tests/test_opengym_mvp.py",
+    "wellbeing/commute.py", "wellbeing/commute_mcp.py", "tests/test_commute.py",
+    "docs/integrations/google-maps-commute-fa.md", "examples/commute-places.synthetic.json",
+    "plugins/wellbeing-commute/plugin.json", "plugins/wellbeing-commute/mcp.json",
+    "plugins/wellbeing-commute/skills/commute/SKILL.md",
 )
 SKILLS = ("wellbeing-intake", "wellbeing-orchestrate", "wellbeing-analyze", "wellbeing-coach", "wellbeing-review",
           "wellbeing-host-operations", "wellbeing-domain-context", "wellbeing-install",
@@ -63,6 +67,7 @@ SECRET_PATTERNS = (
     ("provider-api-key", re.compile(r"\bsk-(?:proj-|ant-api\d+-)?[A-Za-z0-9_-]{32,}\b")),
     ("slack-token", re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{20,}\b")),
     ("google-oauth-client-secret", re.compile(r"\bGOCSPX-[A-Za-z0-9_-]{20,}\b")),
+    ("google-api-key", re.compile(r"\bAIza[0-9A-Za-z_-]{35}\b")),
 )
 LINK = re.compile(r"!?\[[^\]\n]*\]\(\s*(<[^>]+>|[^\s)]+)(?:\s+[\"'][^\n]*?[\"'])?\s*\)")
 

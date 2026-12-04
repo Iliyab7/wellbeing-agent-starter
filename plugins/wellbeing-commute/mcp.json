@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "wellbeing-commute": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "wellbeing.commute_mcp"],
+      "env_vars": ["GOOGLE_ROUTES_API_KEY", "WELLBEING_COMMUTE_PLACES"]
+    }
+  }
+}
