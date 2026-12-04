@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — commute planning
+
+Add a dedicated commute MCP plugin with traffic-aware route estimates, a Google Maps browser-observation fallback, origin lookup from authorized check-ins, and a private calendar reminder draft and reconciliation plan.
+
 ## 0.4.12 — field-level intake and tracked resolution
 
 Separate provisional evidence from usable observations and discovery coverage. Verify an editorial decision when an edition is reviewed.

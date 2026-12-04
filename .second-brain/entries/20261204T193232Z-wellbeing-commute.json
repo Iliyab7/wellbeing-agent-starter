@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "20261204T193232Z-wellbeing-commute",
+  "repository": "Iliyab7/wellbeing-agent-starter",
+  "occurred_at": "2026-12-04T19:32:32.9141307+00:00",
+  "title": "Commute planning plugin with recent check-ins and private reminder reconciliation",
+  "summary": "Added optional route estimation, arrival evidence as an origin candidate, and calendar reminder drafts and reconciliation.",
+  "outcome": "147 tests ran with a platform symlink skip. Standard-library demo passed 37 operations and the synthetic HTTP restart smoke passed. MCP stdio ran with a synthetic route provider. Google Maps web displayed a live 26–55 minute range for a public route at the target arrival, whose upper bound yields 08:20 departure and 08:10 reminder. No actual user alert was registered.",
+  "status": "local-tested",
+  "decisions": [
+    "Keep place aliases outside GitHub. Separate observed check-ins from inferred trip origin. Use one private reminder per source instance and preserve its key across edits."
+  ],
+  "blockers": [
+    "Google Cloud Console returned HTTP 403 before account selection. Google Routes API credentials, Dot plugin installation, the real calendar reminder write, and delivery are unverified."
+  ],
+  "next_actions": [
+    "Provision a scoped Routes key or use the verified browser-observation workflow. Install in the authorized Dot environment and verify Calendar read, reminder update/cancellation, and device receipt."
+  ],
+  "evidence": [
+    "tests/test_commute.py",
+    "docs/integrations/google-maps-commute-fa.md",
+    "plugins/wellbeing-commute/skills/commute/SKILL.md"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.4.12",
-  "source_revision": "2cc65afcec6dcc5dca90885d068e4b5687fdcfcf",
+  "source_revision": "7007f66bf175693528ea8edeb4649c288c57deb5",
   "files": [
     {
       "path": ".gitattributes",
@@ -88,12 +88,16 @@
       "sha256": "82b15aeae531bfc9942f6b4f24be74458a773db459cf1f2d39b67d4af96003ca"
     },
     {
+      "path": ".second-brain/entries/20261204T193232Z-wellbeing-commute.json",
+      "sha256": "9292b5a3bec29f27322ee79dabc8c781e14eb99fe7528a62da23ad2c34bdfac1"
+    },
+    {
       "path": "AGENTS.md",
       "sha256": "339dd4cc2682f83d05307e6cabb04e215e74ba203794f16b90506946d9a8e890"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "dba52ce0d02c768b076de2f9c9ab0cdfe7a9c597c4890c0e1fbeb3375b1517d8"
+      "sha256": "cf4dfcb100ea941919b5bd12bd86d80bcbcf7a0f78365bfb3274330db82457af"
     },
     {
       "path": "CHAT-STARTER.md",
@@ -109,7 +113,7 @@
     },
     {
       "path": "INSTALL.md",
-      "sha256": "b217a7d1298961a4e95a7e33d8cfbba5d8a34c073bd88df525b5a3c165efa83a"
+      "sha256": "ccc1493abf7cd9555753156db3606055855816c494d1fef516a3988b31f36344"
     },
     {
       "path": "PHONE-SETUP.md",
@@ -121,7 +125,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "d2b7373682a3265001cb6bd5eb29d3ec7765865d5083f7146a2cbb44682d635f"
+      "sha256": "be1030b3a995f65d2632cfe3c997eb9bc9e41370bb86b5bb09190b11c815d0e4"
     },
     {
       "path": "START-HERE.md",
@@ -208,6 +212,10 @@
       "sha256": "3b1d12e30c5a0131637f22ccdfc26773916d2356a5e2e681c31f5059d22383b9"
     },
     {
+      "path": "docs/integrations/google-maps-commute-fa.md",
+      "sha256": "d211655ec1c4e20edeaaf15d73ce8756377a00b1ceb69a16da28e51ae45ea32c"
+    },
+    {
       "path": "docs/mvp/ACCEPTANCE-FA.md",
       "sha256": "d750a5985a976532bb15399648aa15882b2b08386f9ba325c40dcf18bc827604"
     },
@@ -288,6 +296,10 @@
       "sha256": "0be2d6e988a688b486bdd7eeffd1b7c77a55236a74d42b064c4ebcbd9c56d728"
     },
     {
+      "path": "examples/commute-places.synthetic.json",
+      "sha256": "435c2a6573f36a15bd90774cc18cd5df4e78fc0c015b0affc39a25192619f97f"
+    },
+    {
       "path": "examples/policy.synthetic.json",
       "sha256": "8c45ffec55779a46bcccf839f6b912aa0aa58b3c20c696e13ad17088450f1b39"
     },
@@ -302,6 +314,18 @@
     {
       "path": "plugin.json",
       "sha256": "954327faa2a82da15d897d74067f8a00b86aef7ce79f5227614267df4ef87e7a"
+    },
+    {
+      "path": "plugins/wellbeing-commute/mcp.json",
+      "sha256": "ed24ae2239ee533ffa801d86cc394c50220dd3f2a1217cb5472f6a524677738c"
+    },
+    {
+      "path": "plugins/wellbeing-commute/plugin.json",
+      "sha256": "34ec22ba502684ac8c4a24138271979192983aa14a73f164bfef42431b8bf84d"
+    },
+    {
+      "path": "plugins/wellbeing-commute/skills/commute/SKILL.md",
+      "sha256": "576303a00731c5f73e9b7be130f506546a643908b71cf874eb4f401f9056a635"
     },
     {
       "path": "prompts/BOOTSTRAP-EN.md",
@@ -321,7 +345,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "ab9da8710030b3e411a045ffdf0a4575f3dc2751ca3b39ea9a55969d75ff39db"
+      "sha256": "58e8f1525f3fe7cb7e63dc0d36dd13f1162f3e82506666f80d6e336da0bacc2e"
     },
     {
       "path": "qa/inbox-verification.json",
@@ -341,7 +365,7 @@
     },
     {
       "path": "requirements-mvp.txt",
-      "sha256": "1a3ab051e01e08ee874b90d7d9d60a34c4690efa88b1f54d10df344196c6e5a6"
+      "sha256": "011d47668d16d4e4d6bf7eea62ee842e856fe3de326edca88749b2d15438cc99"
     },
     {
       "path": "schemas/policy.schema.json",
@@ -365,7 +389,7 @@
     },
     {
       "path": "scripts/build_release.py",
-      "sha256": "f1aa133a45e1852260197b95a1c35e82aa8df21d56dabcac54e112bf0465217c"
+      "sha256": "2b74d2e5f176fbeebb97cd64916393f5b84ddbae3e6be26f1e92952959ad3691"
     },
     {
       "path": "scripts/ci_mvp.py",
@@ -405,7 +429,7 @@
     },
     {
       "path": "scripts/validate_package.py",
-      "sha256": "0e827821e44b9337def3b019f5126bb60dc67d221a76103616e171b65ca18c7e"
+      "sha256": "c9d09d849faf94a8419a40634a9a83a63ac4eda7286948c698394a95b1fc40e1"
     },
     {
       "path": "skills/wellbeing-analyze/SKILL.md",
@@ -520,6 +544,10 @@
       "sha256": "55c93857cd753d8e40985071bc0bb83bad37f8735cc10586fb3ac7c551df98c3"
     },
     {
+      "path": "tests/test_commute.py",
+      "sha256": "2eaa023cb9a25bf5e42c398ed084900ad5dd827b6bcd442b971d5568e8e9bb79"
+    },
+    {
       "path": "tests/test_core.py",
       "sha256": "380e9fb1d6ef7e9c95ee713258e3099b8028fda4563df4394f53478d4c96f358"
     },
@@ -582,6 +610,14 @@
     {
       "path": "wellbeing/cli.py",
       "sha256": "a0531d805fe694b20430c1b30e83360e9b9199d63c72ecda0f0cf51c694d1e71"
+    },
+    {
+      "path": "wellbeing/commute.py",
+      "sha256": "63ca33ad9be7bcc525d7269fdd86eeb09e4380bffbf32c0e16caadf2cf28ca62"
+    },
+    {
+      "path": "wellbeing/commute_mcp.py",
+      "sha256": "10d4aac17106098e3cec8217b845f4efcb3a8416c6440a9abf876dcdff839c12"
     },
     {
       "path": "wellbeing/core.py",

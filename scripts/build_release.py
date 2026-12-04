@@ -20,7 +20,7 @@ ROOT_FILES = {
     "INSTALL.md", "INSTALL-HTTP.md", "PHONE-SETUP.md", "WORK-PLAN.md", "requirements-mvp.txt", "Dockerfile",
     "compose.yaml", "plugin.json", "LICENSE", "LICENSE.md", "LICENSE.txt",
 }
-PUBLIC_DIRS = {"agents", "skills", "adapters", "prompts", "templates", "docs", "wellbeing",
+PUBLIC_DIRS = {"agents", "skills", "adapters", "prompts", "templates", "docs", "wellbeing", "plugins",
                "tests", "examples", "schemas", "scripts", "qa", ".github", ".second-brain"}
 EXCLUDE_PARTS = {"__pycache__", ".pytest_cache", ".mypy_cache", ".venv", "venv",
                  "private", "state", "sessions", "exports", "source-review", "meetings", "history"}

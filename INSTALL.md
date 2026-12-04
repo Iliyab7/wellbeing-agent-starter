@@ -45,6 +45,8 @@ Reconcile previously discovered but unwritten items, even outside the default re
 
 ## After onboarding
 
+For in-person calendar trips, use the optional [Wellbeing Commute setup](docs/integrations/google-maps-commute-fa.md). Keep its reminder channel and authorization separate from newspaper delivery.
+
 On an ordinary return or an agreed editorial review, use the personal newspaper's health section as the default output format. First recover the participant's latest output and contact preferences from the private Sheet. Honor explicit changes and save them for later runs. If reports are disabled, keep authorized monitoring and Sheet updates private; skip editorial preparation and unsolicited contact. A direct request can receive its own answer without changing the standing preference. Additional services or coaching depend on the participant's request or agreed goal. Give the Coach the Analyst's relevant current findings, trends, gaps and constraints when needed.
 
 During a background check, quietly refresh the provisional profile from new or corrected authorized evidence. Keep source, observation window and uncertainty attached. No routine check-in or per-event report is required. Use the existing edition and attention agreement for delivery; a default format does not create a job or authorize a send.
