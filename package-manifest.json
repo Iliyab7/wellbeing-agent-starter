@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.4.12",
-  "source_revision": "6b00bd60bfd0ce59bc4e5cb6dc72e5f8825d13d3",
+  "source_revision": "2cc65afcec6dcc5dca90885d068e4b5687fdcfcf",
   "files": [
     {
       "path": ".gitattributes",
@@ -21,7 +21,7 @@
     },
     {
       "path": ".second-brain/entries/2026-11-19-first-encounter.md",
-      "sha256": "e2a7cef6afe48973332f6a7cbe47c4ae5c2b311c7ea29d2eef576eb031f7228d"
+      "sha256": "57955564c02780427b0b48f0168c4413083a0d132a518571f6e1f942d42c9909"
     },
     {
       "path": ".second-brain/entries/2026-11-19-passive-baseline.md",
@@ -62,6 +62,10 @@
     {
       "path": ".second-brain/entries/2026-11-24-partial-report-followup.md",
       "sha256": "a8749e76818bb3912c533f0701d0978d41de55654ac2b73ce353e6b94ec3fef0"
+    },
+    {
+      "path": ".second-brain/entries/2026-12-04-fitbit-source.md",
+      "sha256": "4b42b73e107f2e9d0467571bdf52c4ccdeb37dbeb998e3e5457044d1068eef52"
     },
     {
       "path": ".second-brain/entries/20261106T232655Z-wellbeing-public-pilot.json",
@@ -105,23 +109,23 @@
     },
     {
       "path": "INSTALL.md",
-      "sha256": "f5c05f4dcdd096dd3f658f8aa2dc6af881e785b2ab18a04fd0ed0f62a6b149a4"
+      "sha256": "b217a7d1298961a4e95a7e33d8cfbba5d8a34c073bd88df525b5a3c165efa83a"
     },
     {
       "path": "PHONE-SETUP.md",
-      "sha256": "28fa1c6fe125932523c283525819928cfdde1c421f6a229a3c1214f2cfaed2f1"
+      "sha256": "46e3370b50e871c70c68c0bf839323d5786520e02775b6204eb77cd9b615b80b"
     },
     {
       "path": "README.en.md",
-      "sha256": "f1c4a85bef5ca9812339f3e840811f675b860323f376e4348e880bff9cf2140f"
+      "sha256": "c85fad56e03e652e87f3eab0a9073cf68091708f395d2e0d6da47821c24a640d"
     },
     {
       "path": "README.md",
-      "sha256": "725a59b04d13de5137de4c6fb83fc0811890c04e1267c3e285f26b168a9b82fa"
+      "sha256": "d2b7373682a3265001cb6bd5eb29d3ec7765865d5083f7146a2cbb44682d635f"
     },
     {
       "path": "START-HERE.md",
-      "sha256": "d26d5c2d4b04f1be219fa9703aa1851eb8c2737c751e0dd84742f8b0fa8071c5"
+      "sha256": "6bb7ca71dda5624bfa72bf10a464322377df211ee8072a3fac3e37fe9c757cb2"
     },
     {
       "path": "VERSION",
@@ -190,6 +194,18 @@
     {
       "path": "docs/harvey-handoff.md",
       "sha256": "3944bf24284357093af67ffb934e6206e6e42ad2a5cf02118f7f18d409f0494f"
+    },
+    {
+      "path": "docs/integrations/fitbit-apps-script/Code.gs",
+      "sha256": "0d91a35baecc49eda658f3ccc155b4702b7ea47f110dd85f35b782494fa4f249"
+    },
+    {
+      "path": "docs/integrations/fitbit-apps-script/appsscript.json",
+      "sha256": "c00cf170e0ccff836356ad41717c3349e7e99c25753f5f7f1c25c30f42fda136"
+    },
+    {
+      "path": "docs/integrations/fitbit-google-health.md",
+      "sha256": "3b1d12e30c5a0131637f22ccdfc26773916d2356a5e2e681c31f5059d22383b9"
     },
     {
       "path": "docs/mvp/ACCEPTANCE-FA.md",
@@ -389,7 +405,7 @@
     },
     {
       "path": "scripts/validate_package.py",
-      "sha256": "fd2188b229236a64d8ec127662cfb217feb64578de307a65d26fb8c4908008e5"
+      "sha256": "0e827821e44b9337def3b019f5126bb60dc67d221a76103616e171b65ca18c7e"
     },
     {
       "path": "skills/wellbeing-analyze/SKILL.md",
