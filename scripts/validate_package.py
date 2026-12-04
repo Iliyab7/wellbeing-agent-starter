@@ -44,6 +44,8 @@ REQUIRED = (
     "docs/mvp/CLI-HANDOFF.md", "docs/mvp/research-input.md", "docs/mvp/research.md",
     "docs/mvp/host-contract.md", "docs/mvp/deployment.md", "docs/mvp/opengym.md",
     "docs/mvp/ROADMAP-FA.md", "docs/mvp/ACCEPTANCE-FA.md", "docs/mvp/requirements.json",
+    "docs/integrations/fitbit-google-health.md", "docs/integrations/fitbit-apps-script/Code.gs",
+    "docs/integrations/fitbit-apps-script/appsscript.json",
     "qa/mvp-verification.json", "tests/test_meal_precision.py", "tests/test_role_catalog.py",
     "tests/test_mvp.py", "tests/test_hae_wire.py", "tests/test_bootstrap_mvp.py",
     "tests/test_mcp_mvp.py", "tests/test_opengym_mvp.py",
@@ -53,13 +55,14 @@ SKILLS = ("wellbeing-intake", "wellbeing-orchestrate", "wellbeing-analyze", "wel
           "wellbeing-meal-intake", "wellbeing-emotional-support")
 IGNORED_DIRS = {".git", "dist", "build", "__pycache__", ".pytest_cache", ".venv", "venv", ".mypy_cache"}
 PRIVATE_DIRS = {"private", "state", "sessions", "exports", ".wellbeing", "source-review", "meetings", "history"}
-TEXT_SUFFIXES = {".md", ".txt", ".py", ".json", ".yaml", ".yml", ".toml", ".csv", ".html", ".svg", ".mmd"}
+TEXT_SUFFIXES = {".md", ".txt", ".py", ".gs", ".json", ".yaml", ".yml", ".toml", ".csv", ".html", ".svg", ".mmd"}
 SECRET_PATTERNS = (
     ("private-key", re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----")),
     ("github-token", re.compile(r"\b(?:gh[pousr]_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]{60,})\b")),
     ("aws-access-key", re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b")),
     ("provider-api-key", re.compile(r"\bsk-(?:proj-|ant-api\d+-)?[A-Za-z0-9_-]{32,}\b")),
     ("slack-token", re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{20,}\b")),
+    ("google-oauth-client-secret", re.compile(r"\bGOCSPX-[A-Za-z0-9_-]{20,}\b")),
 )
 LINK = re.compile(r"!?\[[^\]\n]*\]\(\s*(<[^>]+>|[^\s)]+)(?:\s+[\"'][^\n]*?[\"'])?\s*\)")
 

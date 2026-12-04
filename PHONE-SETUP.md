@@ -1,5 +1,7 @@
 # وصل کردن Apple Health به دات
 
+اگر منبع داده دستبند Fitbit است، از [راهنمای اتصال Fitbit با Google Health API](docs/integrations/fitbit-google-health.md) استفاده کن. دادهٔ آیفون که در حساب Google Health دیده می‌شود می‌تواند از Apple Health بیاید.
+
 اول یک نمونه بفرستیم تا دات همان فایل را باز کند و مثلاً قدم‌ها یا خواب ثبت‌شده را بخواند. روی آیفون این کار را یک بار انجام بده. دات تنظیم حساب و بررسی فایل دریافتی را از سمت خودش پیش می‌برد.
 
 1. [Health Auto Export](https://apps.apple.com/us/app/health-auto-export-json-csv/id1115567069) را باز کن. برو به **Export → Automated → New Automation** و نوع را **Email** بگذار.

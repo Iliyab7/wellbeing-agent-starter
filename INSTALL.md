@@ -8,6 +8,10 @@ At the start of each setup, monitoring tick, analysis, coaching task, editorial 
 
 Include this live lookup in every new or reused host job and refresh the instructions of an already-running role on dispatch. On resume reconcile old job payloads so unattended execution performs the lookup too. Keep the commit and paths actually read in the private execution receipt. Keep personal context in the authorized Sheet; never include participant data in repository requests. A software update cannot expand participant permissions. If main or a required file cannot be read, defer the affected operation, retain the last successful source checkpoint and retry the live lookup. Honor stop and revocation immediately even if GitHub is unavailable.
 
+## Optional Fitbit source
+
+When the participant asks to connect Fitbit, open the [Fitbit-to-Sheets setup playbook](docs/integrations/fitbit-google-health.md) from the same GitHub revision and follow its account, consent and verification steps. For a Fitbit tab already registered in the participant's private Wellbeing Sheet, use the playbook's range contract and read it within the existing granted scope. Keep its scheduled ingestion and the agent's readback as separate receipts.
+
 ## Standing authority and filter repair
 
 At setup, upgrade, resume and **every scheduled tick**, distinguish three things in private memory: (1) participant authority for recurring reads and writes, with the original decision reference, scope and subsequent restrictions or revocation; (2) connector capabilities; (3) the query, parser predicates and coverage of a particular run. A receipt or schedule created by Dot describes what it actually checked. Even if that row says “authorized only”, it is not evidence of a participant decision by itself. Record the origin of a limit; never infer broader consent from missing provenance either.
